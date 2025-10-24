@@ -49,7 +49,11 @@ app = FastAPI()
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"],
+    allow_origins=[
+        "http://localhost:8081",
+        # If your friend's URL is also testing, add it here:
+        # "https://dg2jnd5g-3510.uks1.devtunnels.ms" 
+    ],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
