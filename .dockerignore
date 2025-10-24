@@ -1,0 +1,11 @@
+# .dockerignore
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+myvenv/
+venv/
+.env
+.env.*
+node_modules/
+static/

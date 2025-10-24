@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+python-dotenv
+pytesseract
+Pillow
+python-docx
+PyMuPDF
+faiss-cpu
+sentence-transformers
+requests
